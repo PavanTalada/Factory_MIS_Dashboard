@@ -4,6 +4,8 @@ A factory MIS built in Excel and Google Sheets with Apps Script automation. It t
 
 **All data is dummy data.** No employer or confidential information is used.
 
+[Dashboard](dashboard.png).
+
 ## What it does
 
 | Area | What it tracks |
